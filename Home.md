@@ -1,0 +1,16 @@
+# Welcome to Trinity Wiki!
+
+Our wiki serves to provide guidance for advanced configurations and settings of Trinity. In particular, we focus on the following topics:
+
+## Guest OS Installation Guide
+The installation process of Trinity's Guest OS is the same as that of installing [Android-x86](https://www.android-x86.org/installhowto.html) on QEMU. Our guide here aims to simplify the official document of Android-x86 to avoid some unnecessary setups.
+
+## Reproducing Results
+While being a functional project, Trinity is also an academic product. Therefore, it's essential for readers of our paper to be able to reproduce our claimed results. To this end, this part of the wiki focuses on guiding interested readers to conduct the major experiments performed in our study. You can find them here:
+
+- General Setup
+- Intensive Graphics Benchmark
+- Heavy 3D Apps
+- Data Teleporting *vs.* Google goldfish-pipe
+
+## Hope You'll Enjoy the Trinity Experience!
