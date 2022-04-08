@@ -1,5 +1,3 @@
-# Guest OS Installation Guide
-
 ## Before Installation
 
 Before you begin the installation, it's necessary to make sure the following requirements are met:
