@@ -6,7 +6,7 @@ Our wiki serves to provide guidance for advanced configurations and settings of 
 The installation process of Trinity's Guest OS is the same as that of installing [Android-x86](https://www.android-x86.org/installhowto.html) on QEMU. Our guide here aims to simplify the official document of Android-x86 to avoid some unnecessary setups.
 
 ## Reproducing Results
-While being a functional project, Trinity is also an academic product. Therefore, it's essential for readers of our paper to be able to reproduce our claimed results. To this end, this part of the wiki focuses on guiding interested readers to conduct the major experiments performed in our study. You can find them here:
+While being a functional product, Trinity is also an academic project. Therefore, it's essential for readers of our paper to be able to reproduce our claimed results. To this end, this part of the wiki focuses on guiding interested readers to conduct the major experiments performed in our study. You can find them here:
 
 - General Setup
 - Intensive Graphics Benchmark
