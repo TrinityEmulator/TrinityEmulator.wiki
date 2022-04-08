@@ -1,5 +1,5 @@
 ## Emulator Configurations
-Currently, Trinity sets up a 4-core virtual CPU, 4 GB memory, and 1920x1080 display. These configurations conform to that tested in our paper. However, for the guest apps, we mask ourselves as Samsung Galaxy S21 (a high-end Android device) in terms of CPU, GPU, and vendor information so as to unlock certain app features reserved for high-end mobile phones only (e.g., high-quality graphics).
+Currently, Trinity sets up a 4-core virtual CPU, 4 GB memory, 64 GB storage and 1920x1080 display. These configurations conform to that tested in our paper. However, for the guest apps, we mask ourselves as Samsung Galaxy S21 (a high-end Android device) in terms of CPU, GPU, and vendor information so as to unlock certain app features reserved for high-end mobile phones only (e.g., high-quality graphics).
 
 ## ADB Connection
 1. To establish an ADB connection with Trinity, make sure Trinity's WiFi has been turned on and connected first.
@@ -20,4 +20,5 @@ Currently, Trinity sets up a 4-core virtual CPU, 4 GB memory, and 1920x1080 disp
 
 2. If Trinity unfortunately freezes, you can **quickly click the close button several times to force a shutdown**.
 
-
+## Formatting the Disk
+If you find that even a reboot cannot resolve some of the issues, particularly after you have installed the guest OS images, you can try the last resort that almost guarantees to solve any problems---erase the disk and start over. To this end, start a terminal and `cd` to the directory of your `hda.img` file, and type `.\x86_64-softmmu\qemu-img create -f qcow2 hda.img 64G`. A fresh start!
