@@ -15,7 +15,7 @@ While being a functional product, Trinity is also an academic project. Therefore
   
   This page instructs you to generate our major figures in our paper and provides our raw evaluation data.
 
-- General Setup
+- General Experimental Setup
 - Graphics Benchmark
 - Heavy 3D Apps
 - Data Teleporting *vs.* Google goldfish-pipe
