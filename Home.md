@@ -11,7 +11,7 @@ This part of wiki gives instructions on advanced usages (e.g., `adb` connections
 ## Reproducing Results
 While being a functional product, Trinity is also an academic project. Therefore, it's essential for readers of our paper to be able to reproduce our claimed results. To this end, this part of the wiki focuses on guiding interested readers to conduct the major experiments performed in our study. You can find them here:
 
-- Measurement Data and Figure Scripts
+- [Measurement Data and Figure Scripts](https://github.com/TrinityEmulator/EvaluationScript#readme)
 - General Setup
 - Intensive Graphics Benchmark
 - Heavy 3D Apps
