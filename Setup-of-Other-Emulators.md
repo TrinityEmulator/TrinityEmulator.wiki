@@ -103,10 +103,12 @@ Note that the setup of different emulators can be very different and tricky some
 ## Windows Subsystem for Android (WSA)
 
 - **Download**
+
    Follow Microsoft's guide [here](https://docs.microsoft.com/en-us/windows/android/wsa/). Note that you should have a Windows 11 host system and turn on Hyper-V as instructed [here](https://github.com/TrinityEmulator/TrinityEmulator/wiki/Guest-OS-Installation-Guide#before-installation).
 
 - **Configuration**
-  Not much can be configured for WSA.
+
+   In developer options, choose the proper GPU for rendering.
 
 - **`ADB` Connection**
 
