@@ -22,7 +22,15 @@ While being a functional product, Trinity is also an academic project. Therefore
   This page instructs you to set up other emulators we compare in our work, including DAOW, Bluestacks, VMWare, GAE, WSA, and QEMU-KVM, in case you want to run the experiments on the other emulators to compare the results.
 
 - Graphics Benchmark
+
+  This page guides you to perform the graphics benchmark in our evaluation. We provide short videos for more comprehensive guides.
+  
 - Heavy 3D Apps
+
+  This page tells you how to measure FPS data on different emulators when running the heavy 3D apps in our evaluation.
+
 - Data Teleporting *vs.* Google goldfish-pipe
+
+  This page shows the tools we develop for benchmarking the data transfer efficiency of our data teleporting mechanism and the state-of-the-art Google goldfish-pipe.
 
 ## Hope You'll Enjoy the Trinity Experience!
