@@ -1,4 +1,4 @@
-This page instructs you to set up other emulators we compare in our work, including DAOW, Bluestacks, VMWare, GAE, WSA, and QEMU-KVM. 
+This page instructs you to set up other emulators we compare in our work, including DAOW, Bluestacks, VMWare Workstation, GAE, WSA, and QEMU-KVM. 
 
 ***This is in case you want to run the experiments on the other emulators to compare the results***. 
 
@@ -6,9 +6,9 @@ Note that the setup of different emulators can be very different and tricky some
 
 ## DAOW
 
-- **Download Link**
+- **Download**
 
-  [https://www.gameloop.com/product/tencent-gaming-buddy](https://www.gameloop.com/product/tencent-gaming-buddy)
+  Download here: [https://www.gameloop.com/product/tencent-gaming-buddy](https://www.gameloop.com/product/tencent-gaming-buddy)
 
 - **Configurations**
 
@@ -38,9 +38,9 @@ Note that the setup of different emulators can be very different and tricky some
 
 ## Bluestacks
 
-- **Download Link**
+- **Download**
 
-  [https://www.bluestacks.com/bluestacks-5.html](https://www.bluestacks.com/bluestacks-5.html)
+  Download here: [https://www.bluestacks.com/bluestacks-5.html](https://www.bluestacks.com/bluestacks-5.html)
 
 - **Configurations**
 
@@ -64,3 +64,24 @@ Note that the setup of different emulators can be very different and tricky some
 
   2. Establish connection through `adb connect 127.0.0.1:5555`.
 
+## VMWare Workstation
+
+- **Download**
+
+  Download here: [https://www.vmware.com/products/workstation-player.html](https://www.vmware.com/products/workstation-player.html)
+
+- **Configurations**
+
+  1. We assume you have some experience using VMWare. In that case, the configurations and installation of Android-x86 on VMWare should be similar to that of a typical Linux distribution (e.g., Ubuntu).
+  2. First, download [Android-x86 7.1](https://osdn.net/projects/android-x86/downloads/67834/android-x86_64-7.1-r5.iso/).
+  3. Create a new virtual machine with the downloaded ISO. During the process, configure the CPU core number to 4, memory to 4 GB, and storage to 64 GB. Also, enable the `Accelerate 3D Graphics` option in the `Display` settings. Network Adapter should be left to NAT.
+  4. Finish configurations and boot the system. If you wish to install Android-x86, follow our guide [here](https://github.com/TrinityEmulator/TrinityEmulator/wiki/Guest-OS-Installation-Guide).
+  5. After you have booted/installed the system, you may want to turn on Intel Houdini for supporting ARM-based apps. To this end, open the `Terminal Emulator` app built in the system, enter `su` and grant the app superuser privileges. And then type `enable_nativebridge` to turn on Houdini.
+
+- **`ADB` Connection**
+
+  1. Make sure you have turned on and connected to WiFi.
+
+  2. Since we are behind NAT, you need first to acquire the local IP address by typing `ifconfig` in the `Terminal Emulator` app.
+
+  2. Assume your IP address is `10.0.0.1`, establish connection through `adb connect 10.0.0.1:5555`.
