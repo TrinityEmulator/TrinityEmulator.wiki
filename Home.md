@@ -17,6 +17,8 @@ While being a functional product, Trinity is also an academic project. Therefore
 
 ### Conduct Experiments
 
+  To conduct our experiments independently, you need to understand the setup of all the other evaluated emulators if you wish to compare Trinity's results with theirs as shown in our study. We then detail how to conduct the three major experiments discussed in Trinity's paper.
+
 - [Setup of Other Emulators](https://github.com/TrinityEmulator/TrinityEmulator/wiki/Setup-of-Other-Emulators)
 
   This page instructs you to set up other emulators we compare in our work, including DAOW, Bluestacks, VMWare, GAE, WSA, and QEMU-KVM, in case you want to run the experiments on the other emulators to compare the results.
