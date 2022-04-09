@@ -9,11 +9,13 @@ The installation process of Trinity's Guest OS is the same as that of installing
 This part of wiki gives instructions on advanced usages (e.g., `adb` connections) that you may find useful for debugging and resolving issues.
 
 ## Reproducing Results
-While being a functional product, Trinity is also an academic project. Therefore, it's essential for readers of our paper to be able to reproduce our claimed results. To this end, this part of the wiki focuses on guiding interested readers to conduct the major experiments performed in our study. You can find them here:
+While being a functional product, Trinity is also an academic project. Therefore, it's essential for readers of our paper to be able to reproduce our claimed results. To this end, this part of the wiki focuses on guiding interested readers to 1) generate our papers' figures with our measurement data, and 2) conduct the major experiments performed in our study. You can find them here:
 
-- [Measurement Data and Figure Scripts](https://github.com/TrinityEmulator/EvaluationScript#readme)
+### [Measurement Data and Figure Scripts](https://github.com/TrinityEmulator/EvaluationScript#readme)
   
   This page instructs you to generate our major figures in our paper and provides our raw evaluation data.
+
+### Conduct Experiments
 
 - [Setup of Other Emulators](https://github.com/TrinityEmulator/TrinityEmulator/wiki/Setup-of-Other-Emulators)
 
