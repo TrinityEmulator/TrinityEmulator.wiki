@@ -15,7 +15,7 @@ While being a functional product, Trinity is also an academic project. Therefore
   
   This page instructs you to generate our major figures in our paper and provides our raw evaluation data.
 
-- General Experimental Setup
+- [Setup of Other Emulators](https://github.com/TrinityEmulator/TrinityEmulator/wiki/Setup-of-Other-Emulators)
 
   This page describes how to set up the general experimental environments, including the setup of other emulators used for comparisons.
 
