@@ -8,7 +8,7 @@ Currently, Trinity sets up a 4-core virtual CPU, 4 GB memory, 64 GB storage and 
 <h4>The status bar shows that WiFi is connected</h4>
 </div>
 
-2. In a terminal, type `adb connect 127.0.0.1:1080`. Of course, you need an `adb` in your PATH, see [here](https://www.xda-developers.com/install-adb-windows-macos-linux/).
+2. In a terminal, type `adb connect 127.0.0.1:5555`. Of course, you need an `adb` in your PATH, see [here](https://www.xda-developers.com/install-adb-windows-macos-linux/).
 
 3. If prompt: `connected to 127.0.0.1:5555`, you are connected. Else, retry step 2.
 
