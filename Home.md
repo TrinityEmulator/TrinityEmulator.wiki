@@ -13,7 +13,7 @@ While being a functional product, Trinity is also an academic project. Therefore
 
 ### [Measurement Data and Figure Scripts](https://github.com/TrinityEmulator/EvaluationScript#readme)
   
-  This page instructs you to generate our major figures in our paper and provides our raw evaluation data.
+  This page demonstrates how to generate our major figures in our paper and provides our raw evaluation data and their format explanations.
 
 ### Conduct Experiments
 
