@@ -17,7 +17,7 @@ While being a functional product, Trinity is also an academic project. Therefore
 
 - [Setup of Other Emulators](https://github.com/TrinityEmulator/TrinityEmulator/wiki/Setup-of-Other-Emulators)
 
-  This page describes how to set up the general experimental environments, including the setup of other emulators used for comparisons.
+  This page instructs you to set up other emulators we compare in our work, including DAOW, Bluestacks, VMWare, GAE, WSA, and QEMU-KVM, in case you want to run the experiments on the other emulators to compare the results.
 
 - Graphics Benchmark
 - Heavy 3D Apps
