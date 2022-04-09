@@ -1,4 +1,4 @@
-This page instructs you to set up other emulators we compare in our work, including DAOW, Bluestacks, VMWare Workstation, GAE, WSA, and QEMU-KVM. 
+This page instructs you to set up other emulators we compare in our work, including DAOW, Bluestacks, VMWare Workstation, Google Android Emulator, Windows Subsystem of Android, and QEMU-KVM. 
 
 ***This is in case you want to run the experiments on the other emulators to compare the results***. 
 
@@ -75,7 +75,7 @@ Note that the setup of different emulators can be very different and tricky some
   1. We assume you have some experience using VMWare. In that case, the configurations and installation of Android-x86 on VMWare should be similar to that of a typical Linux distribution (e.g., Ubuntu).
   2. First, download [Android-x86 7.1](https://osdn.net/projects/android-x86/downloads/67834/android-x86_64-7.1-r5.iso/).
   3. Create a new virtual machine with the downloaded ISO. During the process, configure the CPU core number to 4, memory to 4 GB, and storage to 64 GB. Also, enable the `Accelerate 3D Graphics` option in the `Display` settings. Network Adapter should be left to NAT.
-  4. Finish configurations and boot the system. If you wish to install Android-x86, follow our guide [here](https://github.com/TrinityEmulator/TrinityEmulator/wiki/Guest-OS-Installation-Guide).
+  4. Finish configurations and boot the system. Install Android-x86, follow our guide [here](https://github.com/TrinityEmulator/TrinityEmulator/wiki/Guest-OS-Installation-Guide).
   5. After you have booted/installed the system, you may want to turn on Intel Houdini for supporting ARM-based apps. To this end, open the `Terminal Emulator` app built in the system, enter `su` and grant the app superuser privileges. And then type `enable_nativebridge` to turn on Houdini.
 
 - **`ADB` Connection**
@@ -85,3 +85,61 @@ Note that the setup of different emulators can be very different and tricky some
   2. Since we are behind NAT, you need first to acquire the local IP address by typing `ifconfig` in the `Terminal Emulator` app.
 
   2. Assume your IP address is `10.0.0.1`, establish connection through `adb connect 10.0.0.1:5555`.
+
+## Google Android Emulator (GAE)
+
+- **Download**
+  Google has provided a detailed guide on installing and running GAE, please refer to [https://developer.android.com/studio/run/emulator](https://developer.android.com/studio/run/emulator). Generally, you need to install Android Studio to do all the work. But the process is quite simple.
+
+- **Configuration**
+
+   1. When creating a virtual device on GAE (guide [here](https://developer.android.com/studio/run/managing-avds)), We recommend you choose an Android 11 image as it provides ARM support.
+   2. You should configure the hardware profile (click `Show advanced settings` on the hardware profile configuration page) to a 4-core CPU, 4-GB memory, 64-GB storage, and 1920x108 display. 
+
+- **`ADB` Connection**
+
+   `ADB` connection is automatically established when GAE boots.
+
+## Windows Subsystem for Android (WSA)
+
+- **Download**
+   Follow Microsoft's guide [here](https://docs.microsoft.com/en-us/windows/android/wsa/). Note that you should have a Windows 11 host system and turn on Hyper-V as instructed [here](https://github.com/TrinityEmulator/TrinityEmulator/wiki/Guest-OS-Installation-Guide#before-installation).
+
+- **Configuration**
+  Not much can be configured for WSA.
+
+- **`ADB` Connection**
+
+   `ADB` connection is automatically established when WSA boots.
+
+## QEMU_KVM
+
+- **Download**
+   QEMU-KVM runs only on Linux! See [here](https://www.qemu.org/download/#linux) for installation guide. Generally, you can simply `sudo apt install qemu` on a Debian/Ubuntu machine. In terminal type `egrep -c '(vmx|svm)' /proc/cpuinfo` to check support for KVM (number greater than 0 means KVM support is in place). Type `sudo adduser `id -un` kvm` to add the user to the KVM group.
+
+- **Configuration**
+  1. Downlod [Android-x86 7.1](https://osdn.net/projects/android-x86/downloads/67834/android-x86_64-7.1-r5.iso/).
+  2. Type `qemu-img create -f qcow2 hda.img 64G` to create an image file alongside the downloaded ISO file.
+  3. Run QEMU-KVM with the following command:
+     ```
+     qemu-system-x86_64 \
+     -enable-kvm \
+     -m 4096 \
+     -smp 4 \
+     -cpu host \
+     -device usb-kbd -device usb-tablet \
+     -serial mon:stdio \
+     -boot menu=on \
+     -net nic \
+     -net user,hostfwd=tcp::5555-:5555 \
+     -device virtio-vga,virgl=on \
+     -display gtk,gl=on \
+     -hda hda.img \
+     -cdrom android-x86_64-7.1-r5.iso
+     ```
+  4. Install Android-x86, follow our guide [here](https://github.com/TrinityEmulator/TrinityEmulator/wiki/Guest-OS-Installation-Guide).
+  5. After you have booted/installed the system, you may want to turn on Intel Houdini for supporting ARM-based apps. To this end, open the `Terminal Emulator` app built in the system, enter `su` and grant the app superuser privileges. And then type `enable_nativebridge` to turn on Houdini.
+
+- **`ADB` Connection**
+
+   Establish `ADB` connection through `adb connect 127.0.0.1:5555`.
