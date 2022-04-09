@@ -2,7 +2,7 @@ This page instructs you to set up other emulators we compare in our work, includ
 
 ***This is in case you want to run the experiments on the other emulators to compare the results***. 
 
-Note that the setup of different emulators can be very different and tricky sometimes, and we may have left out certain details. If you do not wish to go through the trouble, feel free to skip this. If you encounter some problems not described here, please contact us.
+Note that the setup of different emulators can be very different and tricky sometimes, and we may have left out certain details. If you do not wish to go through all the troubles, feel free to skip this. If you encounter some problems not described here, please contact us.
 
 ## DAOW
 
