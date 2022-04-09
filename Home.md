@@ -29,10 +29,10 @@ While being a functional product, Trinity is also an academic project. Therefore
   
 - [Heavy 3D Apps](https://github.com/TrinityEmulator/TrinityEmulator/wiki/Heavy-3D-Apps)
 
-  This page tells you how to measure FPS data on different emulators when running the heavy 3D apps in our evaluation.
+  This page tells you how to measure FPS data on different emulators when running the heavy 3D apps in our evaluation. Also in video
 
 - [Data Teleporting *vs.* Google goldfish-pipe](https://github.com/TrinityEmulator/TrinityEmulator/wiki/Data-Teleporting-vs.-Google-goldfish-pipe)
 
-  This page shows the tools we develop for benchmarking the data transfer efficiency of our data teleporting mechanism and the state-of-the-art Google goldfish-pipe.
+  This page shows the tools we develop for benchmarking the data transfer efficiency of our data teleporting mechanism and the state-of-the-art Google goldfish-pipe. Video provided.
 
 ## Hope You'll Enjoy the Trinity Experience!
