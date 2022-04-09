@@ -108,11 +108,11 @@ Note that the setup of different emulators can be very different and tricky some
 
 - **Configuration**
 
-   In developer options, choose the proper GPU for rendering.
+   In WSA's settings page, go to developer options and choose the proper GPU for rendering.
 
 - **`ADB` Connection**
 
-   `ADB` connection is automatically established when WSA boots.
+   Turn on `ADB` connection permission in the developer options and you can see the IP address:port of the `ADB` server. Use `adb connect` to connect to the address:port.
 
 ## QEMU_KVM
 
