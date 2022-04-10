@@ -27,5 +27,7 @@ Follow the video below to run 3DMark.
 
 ## Running GFXBench
 
+Follow the video below to run 3DMark.
+
 [<img src=https://user-images.githubusercontent.com/96227984/162608520-de9e2303-cab1-4023-bfbb-e7bccb504091.jpg width=45%>](https://drive.google.com/file/d/1ppN-E9iRHLEEtwunghL373bVfoL9Tgu6/preview)
 
