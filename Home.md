@@ -1,6 +1,6 @@
 # Welcome to Trinity Wiki!
 
-Our wiki serves to provide guidance for advanced configurations and settings of Trinity. In particular, we focus on the following topics:
+Our wiki serves to provide guidance on advanced configurations and settings of Trinity. In particular, we focus on the following topics:
 
 ## [Guest OS Installation Guide](https://github.com/TrinityEmulator/TrinityEmulator/wiki/Guest-OS-Installation-Guide)
 The installation process of Trinity's Guest OS is the same as that of installing [Android-x86](https://www.android-x86.org/installhowto.html) on QEMU. Our guide here aims to simplify the official document of Android-x86 to avoid some unnecessary setups.
