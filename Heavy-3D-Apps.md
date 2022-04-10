@@ -38,3 +38,7 @@ Please refer to the [wiki for graphics benchmark](https://github.com/TrinityEmul
 
     <img src=https://user-images.githubusercontent.com/96227984/162612732-1187fbf8-6cd6-4951-92cc-69db048b8ddc.png width=45%>
 
+
+## Special Notes
+
+1. If certain game apps crash on Trinity, please retry it several times. This is may be caused by some random bugs in the system.
