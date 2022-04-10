@@ -17,7 +17,7 @@ While being a functional product, Trinity is also an academic project. Therefore
 
 ### Running Evaluation Experiments
 
-  To conduct our experiments independently, you need to understand the setup of all the other evaluated emulators if you wish to compare Trinity's results with theirs as shown in our study. We then detail how to conduct the three major experiments discussed in Trinity's paper.
+  To conduct our experiments independently, you need to understand the setup of all the other evaluated emulators if you wish to compare Trinity's results with theirs as shown in our study. We then detail how to conduct the three major experiments discussed in Trinity's paper. In particular, we **provide short videos** to facilitate your understanding of the experiment process if possible.
 
 - [Setup of Other Emulators](https://github.com/TrinityEmulator/TrinityEmulator/wiki/Setup-of-Other-Emulators)
 
@@ -25,14 +25,14 @@ While being a functional product, Trinity is also an academic project. Therefore
 
 - [Graphics Benchmark](https://github.com/TrinityEmulator/TrinityEmulator/wiki/Graphics-Benchmark)
 
-  This page guides you to perform the graphics benchmark in our evaluation. We provide short videos for more comprehensive guides.
+  This page guides you to perform the graphics benchmark in our evaluation.
   
 - [Heavy 3D Apps](https://github.com/TrinityEmulator/TrinityEmulator/wiki/Heavy-3D-Apps)
 
-  This page tells you how to measure FPS data on different emulators when running the heavy 3D apps in our evaluation. Also with video.
+  This page tells you how to measure FPS data on different emulators when running the heavy 3D apps in our evaluation.
 
 - [Data Teleporting *vs.* Google goldfish-pipe](https://github.com/TrinityEmulator/TrinityEmulator/wiki/Data-Teleporting-vs.-Google-goldfish-pipe)
 
-  This page shows the tools we develop for benchmarking the data transfer efficiency of our data teleporting mechanism and the state-of-the-art Google goldfish-pipe. Video provided.
+  This page shows the tools we develop for benchmarking the data transfer efficiency of our data teleporting mechanism and the state-of-the-art Google goldfish-pipe.
 
 ## Hope You'll Enjoy the Trinity Experience!
