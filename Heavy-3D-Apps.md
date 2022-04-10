@@ -41,4 +41,4 @@ Please refer to the [wiki for graphics benchmark](https://github.com/TrinityEmul
 
 ## Special Notes
 
-1. If certain game apps crash on Trinity, please retry it several times. This is may be caused by some random bugs in the system.
+1. If certain game apps crash on Trinity, please retry it several times. This may be caused by some random bugs in the system.
