@@ -20,21 +20,21 @@ Please refer to the [wiki for graphics benchmark](https://github.com/TrinityEmul
 
 2. Open Afterburner and click the `settings` button.
 
-  <img src=https://user-images.githubusercontent.com/96227984/162612566-20e3b37c-f27f-4cc4-8726-238386b46e21.png width=45%>
+    <img src=https://user-images.githubusercontent.com/96227984/162612566-20e3b37c-f27f-4cc4-8726-238386b46e21.png width=45%>
 
 3. Go to the `Monitoring` tab, and check `Log history to file`. Set the hotkeys for begin and end logging as you wish.
 
-  <img src=https://user-images.githubusercontent.com/96227984/162612655-32247e6d-fea2-4168-965c-b84c0e596831.png width=45%>
+    <img src=https://user-images.githubusercontent.com/96227984/162612655-32247e6d-fea2-4168-965c-b84c0e596831.png width=45%>
 
 4. Check Framerate monitoring.
 
-  <img src=https://user-images.githubusercontent.com/96227984/162612794-ff54682e-d851-4e95-ac89-8cf438af3352.png width=45%>
+    <img src=https://user-images.githubusercontent.com/96227984/162612794-ff54682e-d851-4e95-ac89-8cf438af3352.png width=45%>
 
 3. Close settings and click the `monitor` button here.
 
-  <img src=https://user-images.githubusercontent.com/96227984/162612500-8cf32d28-fc2a-4797-8270-61a580774c09.png width=45%>
+    <img src=https://user-images.githubusercontent.com/96227984/162612500-8cf32d28-fc2a-4797-8270-61a580774c09.png width=45%>
 
 4. Use your set hotkeys for begin/end logging when running DAOW or Bluestacks. The log file is stored in the path set in step 3, see there.
 
-  <img src=https://user-images.githubusercontent.com/96227984/162612732-1187fbf8-6cd6-4951-92cc-69db048b8ddc.png width=45%>
+    <img src=https://user-images.githubusercontent.com/96227984/162612732-1187fbf8-6cd6-4951-92cc-69db048b8ddc.png width=45%>
 
