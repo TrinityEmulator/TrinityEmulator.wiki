@@ -122,20 +122,21 @@ Note that the setup of different emulators can be very different and tricky some
 - **Configuration**
   1. Downlod [Android-x86 7.1](https://osdn.net/projects/android-x86/downloads/67834/android-x86_64-7.1-r5.iso/).
   2. Type `qemu-img create -f qcow2 hda.img 64G` to create an image file alongside the downloaded ISO file.
-  3. Run QEMU-KVM with the following command:
+  3. Run QEMU-KVM with the following command at the directory where you store the IMG and ISO files:
      ```
      qemu-system-x86_64 \
      -enable-kvm \
      -m 4096 \
      -smp 4 \
      -cpu host \
-     -device usb-kbd -device usb-tablet \
+     -soundhw hda \
+     -machine usb=on -device usb-kbd \
      -serial mon:stdio \
      -boot menu=on \
      -net nic \
      -net user,hostfwd=tcp::5555-:5555 \
      -device virtio-vga,virgl=on \
-     -display gtk,gl=on \
+     -display sdl,gl=on \
      -hda hda.img \
      -cdrom android-x86_64-7.1-r5.iso
      ```
