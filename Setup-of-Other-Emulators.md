@@ -114,7 +114,7 @@ Note that the setup of different emulators can be very different and tricky some
 
    Turn on `ADB` connection permission in the developer options and you can see the IP address:port of the `ADB` server. Use `adb connect` to connect to the address:port.
 
-## QEMU_KVM
+## QEMU-KVM
 
 - **Download**
    QEMU-KVM runs only on Linux! See [here](https://www.qemu.org/download/#linux) for installation guide. Generally, you can simply `sudo apt install qemu` on a Debian/Ubuntu machine. In terminal type `egrep -c '(vmx|svm)' /proc/cpuinfo` to check support for KVM (number greater than 0 means KVM support is in place). Type `sudo adduser `id -un` kvm` to add the user to the KVM group.
