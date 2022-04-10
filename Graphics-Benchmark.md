@@ -27,7 +27,13 @@ Follow the video below to run 3DMark.
 
 ## Running GFXBench
 
-Follow the video below to run 3DMark.
+Follow the video below to run GFXBench.
 
 [<img src=https://user-images.githubusercontent.com/96227984/162608520-de9e2303-cab1-4023-bfbb-e7bccb504091.jpg width=45%>](https://drive.google.com/file/d/1ppN-E9iRHLEEtwunghL373bVfoL9Tgu6/preview)
+
+## Special Notes
+
+- If you find that Google Play "crashes" on Trinity during login, simply wait for a second and retry it later. This is mostly because Google Play is updating itself as Trinity does not host the latest Google Play.
+
+- Bluestacks needs some special tweaks of options to run 3DMark and GFXBench. In the "Settings" page, go to "Graphics" and set "Graphics engine mode" to "Compatibility" to run 3DMark, to "Performance" to run GFXBench. Otherwise, the tests cannot be successfully run.
 
