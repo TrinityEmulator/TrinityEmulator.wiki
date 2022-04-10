@@ -15,7 +15,7 @@ While being a functional product, Trinity is also an academic project. Therefore
   
   This page demonstrates how to generate our major figures in our paper and provides our raw evaluation data and their format explanations.
 
-### Conduct Experiments
+### Running Evaluation Experiments
 
   To conduct our experiments independently, you need to understand the setup of all the other evaluated emulators if you wish to compare Trinity's results with theirs as shown in our study. We then detail how to conduct the three major experiments discussed in Trinity's paper.
 
