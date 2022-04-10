@@ -2,7 +2,7 @@
 ### 2. [Advanced Usages](https://github.com/TrinityEmulator/TrinityEmulator/wiki/Advanced-Usages)
 ### 3. [Result Reproducing](https://github.com/TrinityEmulator/TrinityEmulator/wiki#reproducing-results)
 - [Measurement Data and Figure Scripts](https://github.com/TrinityEmulator/EvaluationScript#readme)
-- [Conduct Experiments](https://github.com/TrinityEmulator/TrinityEmulator/wiki#conduct-experiments)
+- [Running Evaluation Experiments](https://github.com/TrinityEmulator/TrinityEmulator/wiki#running-evaluation-experiments)
   - [Setup of Other Emulators](https://github.com/TrinityEmulator/TrinityEmulator/wiki/Setup-of-Other-Emulators)
   - [Graphics Benchmark](https://github.com/TrinityEmulator/TrinityEmulator/wiki/Graphics-Benchmark)
   - [Heavy 3D Apps](https://github.com/TrinityEmulator/TrinityEmulator/wiki/Heavy-3D-Apps)
