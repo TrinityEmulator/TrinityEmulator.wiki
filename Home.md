@@ -17,7 +17,7 @@ While being a functional product, Trinity is also an academic project. Therefore
 
 ### Running Evaluation Experiments
 
-  To conduct our experiments independently, you need to understand the setup of all the other evaluated emulators if you wish to compare Trinity's results with theirs as shown in our study. We then detail how to conduct the three major experiments discussed in Trinity's paper. In particular, we **provide short videos** to facilitate your understanding of the experiment process if possible.
+  To conduct our experiments independently, you need to understand the setup of all the other evaluated emulators if you wish to compare Trinity's results with theirs as shown in our study. We then detail how to conduct the major experiments discussed in Trinity's paper. In particular, we **provide short videos** to facilitate your understanding of the experiment process if possible.
 
 - [Setup of Other Emulators](https://github.com/TrinityEmulator/TrinityEmulator/wiki/Setup-of-Other-Emulators)
 
