@@ -89,6 +89,7 @@ Note that the setup of different emulators can be very different and tricky some
 ## Google Android Emulator (GAE)
 
 - **Download**
+
   Google has provided a detailed guide on installing and running GAE, please refer to [https://developer.android.com/studio/run/emulator](https://developer.android.com/studio/run/emulator). Generally, you need to install Android Studio to do all the work. But the process is quite simple.
 
 - **Configuration**
