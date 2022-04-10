@@ -31,8 +31,4 @@ While being a functional product, Trinity is also an academic project. Therefore
 
   This page tells you how to measure FPS data on different emulators when running the heavy 3D apps in our evaluation.
 
-- [Data Teleporting *vs.* Google goldfish-pipe](https://github.com/TrinityEmulator/TrinityEmulator/wiki/Data-Teleporting-vs.-Google-goldfish-pipe)
-
-  This page shows the tools we develop for benchmarking the data transfer efficiency of our data teleporting mechanism and the state-of-the-art Google goldfish-pipe.
-
 ## Hope You'll Enjoy the Trinity Experience!
