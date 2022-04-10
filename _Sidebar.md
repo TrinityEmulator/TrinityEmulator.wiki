@@ -6,4 +6,3 @@
   - [Setup of Other Emulators](https://github.com/TrinityEmulator/TrinityEmulator/wiki/Setup-of-Other-Emulators)
   - [Graphics Benchmark](https://github.com/TrinityEmulator/TrinityEmulator/wiki/Graphics-Benchmark)
   - [Heavy 3D Apps](https://github.com/TrinityEmulator/TrinityEmulator/wiki/Heavy-3D-Apps)
-  - [Data Teleporting *vs.* goldfish-pipe](https://github.com/TrinityEmulator/TrinityEmulator/wiki/Data-Teleporting-vs.-Google-goldfish-pipe)
