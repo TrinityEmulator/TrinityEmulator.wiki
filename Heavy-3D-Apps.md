@@ -10,7 +10,7 @@ Please refer to the [wiki for graphics benchmark](https://github.com/TrinityEmul
 
 3. Follow the video below for how to record FPS data when running game apps.
 
-[<img src=https://user-images.githubusercontent.com/96227984/162611365-f6aae6b7-018a-468d-839c-92e930f74ed2.jpg width=45%>](https://drive.google.com/file/d/1EBfgCEEjWSWph9FxrKHpqJxccdsKppb_/preview)
+    [<img src=https://user-images.githubusercontent.com/96227984/162611365-f6aae6b7-018a-468d-839c-92e930f74ed2.jpg width=45%>](https://drive.google.com/file/d/1EBfgCEEjWSWph9FxrKHpqJxccdsKppb_/preview)
 
 4. After the experiment with an app is done, you can use `adb pull /path/to/solopi/recording ./` to pull data from the emulator to the host directory.
 
