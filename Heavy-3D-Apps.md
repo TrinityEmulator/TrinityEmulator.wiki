@@ -34,7 +34,7 @@ Please refer to the [wiki for graphics benchmark](https://github.com/TrinityEmul
 
     <img src=https://user-images.githubusercontent.com/96227984/162612500-8cf32d28-fc2a-4797-8270-61a580774c09.png width=45%>
 
-4. Use your set hotkeys for begin/end logging when running DAOW or Bluestacks. The log file is stored in the path set in step 3, see there.
+4. Use your set hotkeys to begin/end logging when running DAOW or Bluestacks. The log file is stored in the path set in step 3, see there.
 
     <img src=https://user-images.githubusercontent.com/96227984/162612732-1187fbf8-6cd6-4951-92cc-69db048b8ddc.png width=45%>
 
