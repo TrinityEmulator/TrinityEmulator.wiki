@@ -1,38 +1,38 @@
 1. Run Trinity through our provided Batch file. At the grub interface, select the last option---Installation - Install Android-x86 to harddisk
-  <img  src="https://user-images.githubusercontent.com/96227984/162376653-15f12409-6877-43ee-820b-22d24e3af72c.png" width=45%> 
+    <img  src="https://user-images.githubusercontent.com/96227984/162376653-15f12409-6877-43ee-820b-22d24e3af72c.png" width=45%> 
 
 
 2. Select Create/Modify partitions to configure the harddisk.
-  <img src="https://user-images.githubusercontent.com/96227984/162377068-ac9feb00-fc49-47c5-a236-223317c0fc84.png" width=45%> 
+    <img src="https://user-images.githubusercontent.com/96227984/162377068-ac9feb00-fc49-47c5-a236-223317c0fc84.png" width=45%> 
 
 3. Use GPT.
-  <img src="https://user-images.githubusercontent.com/96227984/162377873-81c38775-a19d-450b-9ff1-bb2424dbad70.png" width=45%> 
+    <img src="https://user-images.githubusercontent.com/96227984/162377873-81c38775-a19d-450b-9ff1-bb2424dbad70.png" width=45%> 
 
 4. Here you'll create a functional disk, use the left/right keys to navigate and select New (i.e., press `Enter` when you navigate to the option).
-  <img src="https://user-images.githubusercontent.com/96227984/162378176-f893e376-1f5b-421b-8223-763baf211e93.png" width=45%> 
+    <img src="https://user-images.githubusercontent.com/96227984/162378176-f893e376-1f5b-421b-8223-763baf211e93.png" width=45%> 
 
 5. You'll be asked to type in specific configurations (e.g., sector size) of the disk, you can simply press `Enter` to all the configurations so as to set them to the default values.
 
 6. After the configurations are done, you need to Write the disk.
-  <img src="https://user-images.githubusercontent.com/96227984/162378530-09d6e5e8-5678-469a-8d96-eaaa0c65eb71.png" width=45%> 
+    <img src="https://user-images.githubusercontent.com/96227984/162378530-09d6e5e8-5678-469a-8d96-eaaa0c65eb71.png" width=45%> 
 
 7. Type `yes` and press `Enter` to confirm write.
 
 8. Select Quit to finish disk setup.
-  <img src="https://user-images.githubusercontent.com/96227984/162378876-2bcf313f-2af9-435d-8f35-e55d6ef2c9df.png" width=45%> 
+    <img src="https://user-images.githubusercontent.com/96227984/162378876-2bcf313f-2af9-435d-8f35-e55d6ef2c9df.png" width=45%> 
 
 9. You can see here a partition has been set up. Directly press `Enter` to continue.
-  <img src="https://user-images.githubusercontent.com/96227984/162379279-75c42f34-2d85-4b2a-a2f1-6c5392dfb72f.png" width=45%> 
+    <img src="https://user-images.githubusercontent.com/96227984/162379279-75c42f34-2d85-4b2a-a2f1-6c5392dfb72f.png" width=45%> 
 
 10. Select the ext4 filesystem. Use up/down keys to navigate the options.
-  <img src="https://user-images.githubusercontent.com/96227984/162379414-430a6fc6-704b-4cb7-b2c5-c7e97cb1844c.png" width=45%> 
+    <img src="https://user-images.githubusercontent.com/96227984/162379414-430a6fc6-704b-4cb7-b2c5-c7e97cb1844c.png" width=45%> 
 
 11. Next, you'll be asked to configure the boot options. For all the configurations, **SELECT YES AND PRESS ENTER**.
 
 12. Disk write begins.
-  <img src="https://user-images.githubusercontent.com/96227984/162379764-775a88fa-f29a-472f-92f3-26469c7ff014.png" width=45%> 
+    <img src="https://user-images.githubusercontent.com/96227984/162379764-775a88fa-f29a-472f-92f3-26469c7ff014.png" width=45%> 
 
 13. All done! Enjoy Trinity now. We recommend rebooting first instead of directly running as the resolution may be low if you choose to directly run (if that happens, an additional reboot can solve that).
-  <img src="https://user-images.githubusercontent.com/96227984/162379853-fb21ec61-5fa4-4a8a-8c10-25b9911c53cc.png" width=45%> 
+    <img src="https://user-images.githubusercontent.com/96227984/162379853-fb21ec61-5fa4-4a8a-8c10-25b9911c53cc.png" width=45%> 
 
 
