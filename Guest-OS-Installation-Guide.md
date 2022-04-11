@@ -1,5 +1,3 @@
-## Installation Steps
-
 1. Run Trinity through our provided Batch file. At the grub interface, select the last option---Installation - Install Android-x86 to harddisk
 <img  src="https://user-images.githubusercontent.com/96227984/162376653-15f12409-6877-43ee-820b-22d24e3af72c.png" width=45%> 
 
