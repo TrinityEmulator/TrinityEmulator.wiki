@@ -40,3 +40,9 @@ Follow the video below to run GFXBench.
 - Bluestacks needs some special tweaks of options to run 3DMark and GFXBench. In the "Settings" page, go to "Graphics" and set "Graphics engine mode" to "Compatibility" to run 3DMark, to "Performance" to run GFXBench. Otherwise, the tests cannot be successfully run.
 
 - Not all emulators can run the tests, please refer to our paper's `Figure 4` and `Figure 5` for more details.
+
+- In the paper, we also compare our results with that of the native PC, which is done using the native Windows clients of 3DMark and GFXBench. Detailed guides below.
+
+    - Unfortunately, 3DMark's Windows client is not free. If you wish to run the tests, you should purchase it [here](https://store.steampowered.com/app/406960/3DMark_Cloud_Gate_benchmark/). This link points to the Cloudgate benchmark, which is the counterpart of the Slingshot benchmark on Android. See [here] for finding the benchmark on newer versions of 3DMark. Also, you should configure the benchmark to run without V-Sync.
+
+    - Download GFXBench Windows [here](https://gfxbench.com/windows-download). You should choose the OpenGL version of benchmarks for a fair comparision. Other settings are the same as that on Android.
