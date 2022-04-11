@@ -18,7 +18,7 @@ Graphics benchmarks evaluate the full potential of a graphics system. ***Therefo
 
 **NOTE:** the evaluation results are also subjected to the machine state. If your PC is overheating and thus performs some kind of performance throttling, the results may be quite low as the benchmarks test the extreme performance of your machine. 
 
-**In particular, make sure you are using the correct GPU to run the evaluated emulators if your PC has both a dedicated and integrated GPU, which can be examined at Windows' `Task Manager` when you turn on the `GPU Engine` tab. If the used GPU is not desirable, change the default GPU for running the emulators using NVIDIA's `Control Panel`.**
+**In particular, make sure you are using the correct GPU to run the evaluated emulators if your PC has both a dedicated and integrated GPU, which can be examined at Windows' `Task Manager` when you turn on the `GPU Engine` tab. If the used GPU is not desirable, change the default GPU for running the emulators using NVIDIA's `Control Panel`** (see [here](https://www.techadvisor.com/how-to/pc-components/how-set-default-graphics-card-3612668/)). 
 
 
 ## Running 3DMark
