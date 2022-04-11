@@ -43,6 +43,6 @@ Please refer to the [wiki for graphics benchmark](https://github.com/TrinityEmul
 
 1. If certain game apps crash on Trinity, please retry it several times. This may be caused by some random bugs in the system.
 
-2. GAE maps `localhost` (i.e., `127.0.0.1`) to `10.0.2.2`. Therefore, if you wish to use Solopi on GAE, you should go to Solopi's `Settings` (upper right corner of the app), and edit the `ADB Debugging Address` option to `10.0.2.2:5555`. 
+2. GAE maps `localhost` (i.e., `127.0.0.1`) to `10.0.2.2`. Therefore, if you wish to use Solopi on GAE, you should go to Solopi's `Settings` (upper right corner of the app), and edit the `ADB debug address` option to `10.0.2.2:5555`. You do not need to `adb tcpip` for GAE.
 
 3. For VMWare, the network is behind NAT. Therefore, you should always use the actual IP address of your emulator (see [here](https://github.com/TrinityEmulator/TrinityEmulator/wiki/Setup-of-Other-Emulators#vmware-workstation)) rather than `127.0.0.1` in the `adb tcpip` command for Solopi.
