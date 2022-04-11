@@ -2,7 +2,7 @@
 <img  src="https://user-images.githubusercontent.com/96227984/162376653-15f12409-6877-43ee-820b-22d24e3af72c.png" width=45%> 
 
 
-2. Select Create/MOdify partitions to configure the harddisk.
+2. Select Create/Modify partitions to configure the harddisk.
 <img src="https://user-images.githubusercontent.com/96227984/162377068-ac9feb00-fc49-47c5-a236-223317c0fc84.png" width=45%> 
 
 3. Use GPT.
