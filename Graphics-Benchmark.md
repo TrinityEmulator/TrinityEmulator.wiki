@@ -16,7 +16,9 @@ Graphics benchmarks evaluate the full potential of a graphics system. ***Therefo
   - GPU: Intel UHD Graphics 630
   - Display: 1920x1080
 
-**NOTE:** the evaluation results are also subjected to the machine state. If your PC is overheating and thus performs some kind of performance throttling, the results may be quite low as the benchmarks test the extreme performance of your machine. **In particular, make sure you are using the correct GPU to run Trinity if your PC has both a dedicated and integrated GPU, which can be examined at Windows' `Task Manager` when you turn on the `GPU Engine` tab. If the used GPU is not desirable, change the default GPU for running Trinity using NVIDIA's `Control Panel`.**
+**NOTE:** the evaluation results are also subjected to the machine state. If your PC is overheating and thus performs some kind of performance throttling, the results may be quite low as the benchmarks test the extreme performance of your machine. 
+
+**In particular, make sure you are using the correct GPU to run Trinity if your PC has both a dedicated and integrated GPU, which can be examined at Windows' `Task Manager` when you turn on the `GPU Engine` tab. If the used GPU is not desirable, change the default GPU for running Trinity using NVIDIA's `Control Panel`.**
 
 
 ## Running 3DMark
