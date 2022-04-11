@@ -105,7 +105,7 @@ Note that the setup of different emulators can be very different and tricky some
 
 - **Download**
 
-   Follow Microsoft's guide [here](https://docs.microsoft.com/en-us/windows/android/wsa/). Note that you should have a Windows 11 host system and turn on Hyper-V as instructed [here](https://github.com/TrinityEmulator/TrinityEmulator/wiki/Guest-OS-Installation-Guide#before-installation).
+   Follow Microsoft's guide [here](https://docs.microsoft.com/en-us/windows/android/wsa/). Note that you should have a Windows 11 host system and turn on Hyper-V as instructed [here](https://github.com/TrinityEmulator/TrinityEmulator#2-run-trinity).
 
 - **Configuration**
 
