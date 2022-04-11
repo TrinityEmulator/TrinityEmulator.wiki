@@ -1,21 +1,3 @@
-## Before Installation
-
-Before you begin the installation, it's necessary to make sure the following requirements are met:
-
-- Your hardware and software settings should conform to that specified in [README](https://github.com/TrinityEmulator/TrinityEmulator#readme).
-
-- You should turn off Windows' Hyper-V if it's enabled as it inherently conflicts with Intel HAXM. Try the following commands in Windows Terminal: 
-    ```
-    bcdedit /set hypervisorlaunchtype off
-    DISM /Online /Disable-Feature:Microsoft-Hyper-V
-    ```
-    To turn Hyper-V back on later if you need, try:
-    ```
-    bcdedit /set hypervisorlaunchtype auto
-    Enable-WindowsOptionalFeature -Online -FeatureName Microsoft-Hyper-V -All
-    DISM /Online /Enable-Feature /All /FeatureName:Microsoft-Hyper-V
-    ```
-
 ## Installation Steps
 
 1. Run Trinity through our provided Batch file. At the grub interface, select the last option---Installation - Install Android-x86 to harddisk
