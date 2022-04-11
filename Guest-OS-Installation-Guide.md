@@ -11,19 +11,19 @@
 
     <img src="https://user-images.githubusercontent.com/96227984/162377873-81c38775-a19d-450b-9ff1-bb2424dbad70.png" width=45%> 
 
-4. Here you'll create a functional disk, use the left/right keys to navigate and select New (i.e., press `Enter` when you navigate to the option).
+4. Here you'll create a functional disk, use the left/right keys to navigate and select `New` (i.e., press `Enter` when you navigate to the option).
 
     <img src="https://user-images.githubusercontent.com/96227984/162378176-f893e376-1f5b-421b-8223-763baf211e93.png" width=45%> 
 
 5. You'll be asked to type in specific configurations (e.g., sector size) of the disk, you can simply press `Enter` to all the configurations so as to set them to the default values.
 
-6. After the configurations are done, you need to Write the disk.
+6. After the configurations are done, you need to `Write` to the disk.
 
     <img src="https://user-images.githubusercontent.com/96227984/162378530-09d6e5e8-5678-469a-8d96-eaaa0c65eb71.png" width=45%> 
 
 7. Type `yes` and press `Enter` to confirm write.
 
-8. Select Quit to finish disk setup.
+8. Select `Quit` to finish disk setup.
 
     <img src="https://user-images.githubusercontent.com/96227984/162378876-2bcf313f-2af9-435d-8f35-e55d6ef2c9df.png" width=45%> 
 
