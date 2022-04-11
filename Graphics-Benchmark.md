@@ -43,6 +43,6 @@ Follow the video below to run GFXBench.
 
 - In the paper, we also compare our results with that of the native PC, which is done using the native Windows clients of 3DMark and GFXBench. Detailed guides below.
 
-    - Unfortunately, 3DMark's Windows client is not free. If you wish to run the tests, you should purchase it [here](https://store.steampowered.com/app/406960/3DMark_Cloud_Gate_benchmark/). This link points to the Cloudgate benchmark, which is the counterpart of the Slingshot benchmark on Android. See [here] for finding the benchmark on newer versions of 3DMark. Also, you should configure the benchmark to run without V-Sync.
+    - Unfortunately, 3DMark's Windows client is not free. If you wish to run the tests, you should purchase it [here](https://store.steampowered.com/app/406960/3DMark_Cloud_Gate_benchmark/). This link points to the Cloudgate benchmark, which is the counterpart of the Slingshot benchmark on Android. If you cannot see the benchmark in newer versions of 3DMark, see [here](https://support.benchmarks.ul.com/support/solutions/articles/44001875719-i-can-t-find-the-cloud-gate-benchmark-in-3dmark) for guidance. Also, you should configure the benchmark to run without V-Sync.
 
     - Download GFXBench Windows [here](https://gfxbench.com/windows-download). You should choose the OpenGL version of benchmarks for a fair comparision. Other settings are the same as that on Android.
