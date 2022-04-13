@@ -12,7 +12,7 @@ Note that the setup of different emulators can be very different and tricky some
 
 - **Configurations**
 
-  1. First enter settings.
+  1. First enter settings. Note that before you can edit the settings, you need first to open the Google Play Store app below on the `Me` page, which will initiate the download of the DAOW engine.
  
       <img src=https://user-images.githubusercontent.com/96227984/162576206-da1e5067-3cb1-4df6-a5e2-f8b318eaad1e.png width=75%>
 
