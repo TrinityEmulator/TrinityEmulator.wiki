@@ -24,9 +24,9 @@ Note that the setup of different emulators can be very different and tricky some
 
   1. First you need to make sure `adb` permission has been turned on as shown in the figure above.
 
-  2. DAOW does not allow conventional `adb` connections, you need to use the `adb.exe` packed with the binary files (normally in `C:/Program Files/TxGameAssistant/ui/adb.exe`). However, before you can establish actual connections, you'll have to start some apps first, e.g., Google Play Store.
+  2. DAOW does not allow conventional `adb` connections, you need to use the `adb.exe` executable packed with the binary files (normally in `C:/Program Files/TxGameAssistant/ui/adb.exe`). However, before you can establish actual connections, you'll have to start some apps first, e.g., Google Play Store.
 
-  3. Establish `adb` connection through `adb.exe connect localhost`.
+  3. Establish `adb` connection through `adb.exe connect localhost` in Windows Terminal. Here `adb.exe` is the `adb` executable found in the former step.
 
 - **Other Notes**
 
