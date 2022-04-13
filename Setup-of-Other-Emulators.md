@@ -73,7 +73,7 @@ Note that the setup of different emulators can be very different and tricky some
 - **Configurations**
 
   1. We assume you have some experience using VMWare. In that case, the configurations and installation of Android-x86 on VMWare should be similar to that of a typical Linux distribution (e.g., Ubuntu).
-  2. First, download [Android-x86 7.1](https://osdn.net/projects/android-x86/downloads/67834/android-x86_64-7.1-r5.iso/).
+  2. First, download [Android-x86_64 7.1](https://osdn.net/projects/android-x86/downloads/67834/android-x86_64-7.1-r5.iso/).
   3. Create a new virtual machine with the downloaded ISO. During the process, configure the CPU core number to 4, memory to 4 GB, and storage to 64 GB. Also, enable the `Accelerate 3D Graphics` option in the `Display` settings. Network Adapter should be left to NAT.
   4. Finish configurations and boot the system. Install Android-x86, follow our guide [here](https://github.com/TrinityEmulator/TrinityEmulator/wiki/Guest-OS-Installation-Guide).
   5. After you have booted/installed the system, you may want to turn on Intel Houdini for supporting ARM-based apps. To this end, open the `Terminal Emulator` app built in the system, enter `su` and grant the app superuser privileges. And then type `enable_nativebridge` to turn on Houdini.
@@ -121,7 +121,7 @@ Note that the setup of different emulators can be very different and tricky some
    QEMU-KVM runs only on Linux! See [here](https://www.qemu.org/download/#linux) for installation guide. Generally, you can simply `sudo apt install qemu` on a Debian/Ubuntu machine. In terminal type `egrep -c '(vmx|svm)' /proc/cpuinfo` to check support for KVM (number greater than 0 means KVM support is in place). Type `sudo adduser `id -un` kvm` to add the user to the KVM group.
 
 - **Configuration**
-  1. Downlod [Android-x86 7.1](https://osdn.net/projects/android-x86/downloads/67834/android-x86_64-7.1-r5.iso/).
+  1. Downlod [Android-x86_64 7.1](https://osdn.net/projects/android-x86/downloads/67834/android-x86_64-7.1-r5.iso/).
   2. Type `qemu-img create -f qcow2 hda.img 64G` to create an image file alongside the downloaded ISO file.
   3. Run QEMU-KVM with the following command at the directory where you store the IMG and ISO files:
      ```
