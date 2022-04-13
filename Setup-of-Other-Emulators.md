@@ -118,14 +118,7 @@ Note that the setup of different emulators can be very different and tricky some
 ## QEMU-KVM
 
 - **Download**
-   QEMU-KVM runs only on Linux! See [here](https://www.qemu.org/download/#source) for build and installation guide. Make sure your installed QEMU's version is above 5.0. Generally, if you are on a Debian/Ubuntu machine, you should run 
-
-     ```
-       sudo add-apt-repository ppa:jacob/virtualisation 
-       sudo apt install qemu qemu-system-x86
-     ``` 
-
-    In terminal type `egrep -c '(vmx|svm)' /proc/cpuinfo` to check support for KVM (number greater than 0 means KVM support is in place). Type ``sudo adduser `id -un` kvm`` to add the user to the KVM group.
+   QEMU-KVM runs only on Linux! See [here](https://www.qemu.org/download/#source) for build and installation guide. Note that before you begin `configure`, install the following dependencies:`sudo apt install ninja-build libsdl2-dev libpixman-1-dev libvirglrenderer-dev libepoxy-dev`. After `make`, you should `sudo make install` to install QEMU. In terminal type `egrep -c '(vmx|svm)' /proc/cpuinfo` to check support for KVM (number greater than 0 means KVM support is in place). Type ``sudo adduser `id -un` kvm`` to add the user to the KVM group.
 
 - **Configuration**
   1. Downlod [Android-x86_64 7.1](https://osdn.net/projects/android-x86/downloads/67834/android-x86_64-7.1-r5.iso/).
@@ -144,7 +137,7 @@ Note that the setup of different emulators can be very different and tricky some
      -net nic \
      -net user,hostfwd=tcp::5555-:5555 \
      -device virtio-vga,virgl=on \
-     -display gtk,gl=on \
+     -display sdl,gl=on \
      -hda hda.img \
      -cdrom android-x86_64-7.1-r5.iso
      ```
