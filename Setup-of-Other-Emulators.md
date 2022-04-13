@@ -93,7 +93,7 @@ Note that the setup of different emulators can be very different and tricky some
 
      * Enter `reboot -f` to reboot the system and the resolution setting is done.
        
-        <img src=https://user-images.githubusercontent.com/96227984/163207809-a01f7c3c-00f5-40fb-ae28-f2d9a44b6c54.png width=75%> 
+        <img src=https://user-images.githubusercontent.com/96227984/163210429-7c0f79f0-8e67-498b-8c44-e85e0b45b674.png width=75%> 
        
   6. After you have booted/installed the system, you may want to turn on Intel Houdini for supporting ARM-based apps. To this end, open the `Terminal Emulator` app built in the system, enter `su` and grant the app superuser privileges. And then type `enable_nativebridge` to turn on Houdini.
 
