@@ -7,9 +7,11 @@
 
     <img src="https://user-images.githubusercontent.com/96227984/162377068-ac9feb00-fc49-47c5-a236-223317c0fc84.png" width=65%> 
 
-3. Use GPT.
+3. Use GPT and press any key to continue.
 
     <img src="https://user-images.githubusercontent.com/96227984/162377873-81c38775-a19d-450b-9ff1-bb2424dbad70.png" width=65%> 
+
+    <img src=https://user-images.githubusercontent.com/96227984/163095544-57e44ded-191b-4435-b091-035801527133.png width=65%>
 
 4. Here you'll create a functional disk, use the left/right keys to navigate and select `New` (i.e., press `Enter` when you navigate to the option).
 
@@ -37,15 +39,15 @@
 
 11. Next, you'll be asked to confirm formatting and configure the boot options. For all the configurations, **SELECT YES AND PRESS ENTER**.
 
-    <img src=https://user-images.githubusercontent.com/96227984/163094447-278efbf4-a265-4871-a278-516d0510b37f.png width=65%/>
+    <img src=https://user-images.githubusercontent.com/96227984/163094447-278efbf4-a265-4871-a278-516d0510b37f.png width=65%>
 
-    <img src=https://user-images.githubusercontent.com/96227984/163094451-3bb81db8-bb77-481e-86b8-68c583c786dc.png width=65%/>
+    <img src=https://user-images.githubusercontent.com/96227984/163094451-3bb81db8-bb77-481e-86b8-68c583c786dc.png width=65%>
 
-    <img src=https://user-images.githubusercontent.com/96227984/163094463-31d31616-c88b-4c58-8973-fcfd394b8363.png width=65%/>
+    <img src=https://user-images.githubusercontent.com/96227984/163094463-31d31616-c88b-4c58-8973-fcfd394b8363.png width=65%>
 
-    <img src=https://user-images.githubusercontent.com/96227984/163094522-eec8f7ea-4e3e-4cf8-8205-068baa3174d0.png width=65%/>
+    <img src=https://user-images.githubusercontent.com/96227984/163094522-eec8f7ea-4e3e-4cf8-8205-068baa3174d0.png width=65%>
 
-    <img src=https://user-images.githubusercontent.com/96227984/163094539-a651b364-9ef4-4e2b-b381-3021076c7f2d.png width=65%/>
+    <img src=https://user-images.githubusercontent.com/96227984/163094539-a651b364-9ef4-4e2b-b381-3021076c7f2d.png width=65%>
 
 12. Installation begins.
 
@@ -53,6 +55,5 @@
 
 13. All done! Enjoy Trinity now. We recommend rebooting first instead of directly running as the resolution may be low if you choose to directly run (if that happens, an additional reboot can solve that).
 
-    <img src=https://user-images.githubusercontent.com/96227984/163094556-d66d0d22-fce4-4cca-9f01-0454243aacb1.png width=65%/>
-
+    <img src=https://user-images.githubusercontent.com/96227984/163094556-d66d0d22-fce4-4cca-9f01-0454243aacb1.png width=65%>
  
