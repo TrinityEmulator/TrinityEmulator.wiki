@@ -16,7 +16,7 @@ Note that the setup of different emulators can be very different and tricky some
  
       <img src=https://user-images.githubusercontent.com/96227984/162576206-da1e5067-3cb1-4df6-a5e2-f8b318eaad1e.png width=75%>
 
-  2. Edit the settings as suggested by the figure below.
+  2. Edit the settings as suggested by the figure below. You need to manually restart DAOW for the settings to come into effect (right-click on the DAOW icon on your Windows Taskbar, click quit and start DAOW again to achieve this).
 
      <img src=https://user-images.githubusercontent.com/96227984/162576624-8bbdf842-31c4-4910-bb36-697d5f2b00be.png width=75%>
 
