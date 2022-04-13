@@ -128,7 +128,8 @@ Note that the setup of different emulators can be very different and tricky some
      git submodule init
      git submodule update --recursive
      ./configure --target-list=x86_64-softmmu
-     make install -j$(nproc)
+     make -j$(nproc)
+     sudo make install
     ```
 
    Other than QEMU, KVM support is also vital. In terminal type `egrep -c '(vmx|svm)' /proc/cpuinfo` to check support for KVM (number greater than 0 means KVM support is in place). Type ``sudo adduser `id -un` kvm`` to add the user to the KVM group.
