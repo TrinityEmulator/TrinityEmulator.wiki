@@ -118,7 +118,18 @@ Note that the setup of different emulators can be very different and tricky some
 ## QEMU-KVM
 
 - **Download**
-   QEMU-KVM runs only on Linux! Unfortunately, QEMU installed through package management services like `apt` is old and incomplete. See [here](https://www.qemu.org/download/#source) for build and installation guide of the latest QEMU with graphics acceleration. Note that before you begin `configure`, install the following dependencies: `sudo apt install ninja-build libsdl2-dev libpixman-1-dev libvirglrenderer-dev libepoxy-dev`. Also, instead of `make`, you should `make install` to install QEMU. 
+   QEMU-KVM runs only on Linux! Unfortunately, QEMU installed through package management services like `apt` is old and incomplete. We provide build and installation guide of the latest QEMU with graphics acceleration. Follow the below. 
+
+    ```
+     sudo apt install ninja-build libsdl2-dev libpixman-1-dev libvirglrenderer-dev libepoxy-dev libgbm-dev
+     git clone https://gitlab.com/qemu-project/qemu.git
+     cd qemu
+     git switch stable-5.0
+     git submodule init
+     git submodule update --recursive
+     ./configure
+     make install -j$(nproc)
+    ```
 
    Other than QEMU, KVM support is also vital. In terminal type `egrep -c '(vmx|svm)' /proc/cpuinfo` to check support for KVM (number greater than 0 means KVM support is in place). Type ``sudo adduser `id -un` kvm`` to add the user to the KVM group.
 
