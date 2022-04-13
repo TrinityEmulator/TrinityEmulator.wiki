@@ -118,7 +118,9 @@ Note that the setup of different emulators can be very different and tricky some
 ## QEMU-KVM
 
 - **Download**
-   QEMU-KVM runs only on Linux! See [here](https://www.qemu.org/download/#source) for build and installation guide. Note that before you begin `configure`, install the following dependencies: `sudo apt install ninja-build libsdl2-dev libpixman-1-dev libvirglrenderer-dev libepoxy-dev`. Also, instead of `make`, you should `make install` to install QEMU. In terminal type `egrep -c '(vmx|svm)' /proc/cpuinfo` to check support for KVM (number greater than 0 means KVM support is in place). Type ``sudo adduser `id -un` kvm`` to add the user to the KVM group.
+   QEMU-KVM runs only on Linux! Unfortunately, QEMU installed through package management services like `apt` is old and incomplete. See [here](https://www.qemu.org/download/#source) for build and installation guide of the latest QEMU with graphics acceleration. Note that before you begin `configure`, install the following dependencies: `sudo apt install ninja-build libsdl2-dev libpixman-1-dev libvirglrenderer-dev libepoxy-dev`. Also, instead of `make`, you should `make install` to install QEMU. 
+
+   Other than QEMU, KVM support is also vital. In terminal type `egrep -c '(vmx|svm)' /proc/cpuinfo` to check support for KVM (number greater than 0 means KVM support is in place). Type ``sudo adduser `id -un` kvm`` to add the user to the KVM group.
 
 - **Configuration**
   1. Downlod [Android-x86_64 7.1](https://osdn.net/projects/android-x86/downloads/67834/android-x86_64-7.1-r5.iso/).
