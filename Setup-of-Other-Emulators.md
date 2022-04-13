@@ -68,7 +68,7 @@ Note that the setup of different emulators can be very different and tricky some
 
 - **Download**
 
-  Download here: [https://www.vmware.com/products/workstation-player.html](https://www.vmware.com/products/workstation-player.html)
+  Download here: [https://www.vmware.com/products/workstation-player.html](https://www.vmware.com/products/workstation-player.html) (the Pro edition is also acceptable if you have already purchased it)
 
 - **Configurations**
 
