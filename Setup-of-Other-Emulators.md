@@ -80,7 +80,7 @@ Note that the setup of different emulators can be very different and tricky some
 
 - **`ADB` Connection**
 
-  1. Make sure you have turned on and connected to WiFi.
+  1. Make sure you have turned on and connected to the virtual machine's WiFi.
 
   2. Since we are behind NAT, you need first to acquire the local IP address by typing `ifconfig` in the `Terminal Emulator` app.
 
