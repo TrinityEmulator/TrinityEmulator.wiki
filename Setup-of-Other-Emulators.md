@@ -127,7 +127,7 @@ Note that the setup of different emulators can be very different and tricky some
      git switch stable-5.0
      git submodule init
      git submodule update --recursive
-     ./configure
+     ./configure --target-list=x86_64-softmmu
      make install -j$(nproc)
     ```
 
