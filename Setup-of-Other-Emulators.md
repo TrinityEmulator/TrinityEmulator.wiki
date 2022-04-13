@@ -76,7 +76,26 @@ Note that the setup of different emulators can be very different and tricky some
   2. First, download [Android-x86_64 7.1](https://osdn.net/projects/android-x86/downloads/67834/android-x86_64-7.1-r5.iso/).
   3. Create a new virtual machine with the downloaded ISO. During the process, configure the CPU core number to 4, memory to 4 GB, and storage to 64 GB. Also, enable the `Accelerate 3D Graphics` option in the `Display` settings. Network Adapter should be left to NAT.
   4. Finish configurations and boot the system. Install Android-x86, follow our guide [here](https://github.com/TrinityEmulator/TrinityEmulator/wiki/Guest-OS-Installation-Guide).
-  5. After you have booted/installed the system, you may want to turn on Intel Houdini for supporting ARM-based apps. To this end, open the `Terminal Emulator` app built in the system, enter `su` and grant the app superuser privileges. And then type `enable_nativebridge` to turn on Houdini.
+  5. After installation, you should change Android's screen resolution to 1920x1080 following the steps below.
+       * Select the `Debug mode` boot option.
+
+          <img src=https://user-images.githubusercontent.com/96227984/163207724-5410d15f-bb40-4778-8760-b7ea2a463827.png width=75%>
+
+      * Enter and you'll see terminal-like interface. Type `mount -o remount,rw /mnt` and `vi /mnt/grub/menu.lst`
+
+         <img src=https://user-images.githubusercontent.com/96227984/163207750-a4eaf7f5-f2bd-42cc-b430-d9128614c1c3.png width=75%>
+
+         <img src=https://user-images.githubusercontent.com/96227984/163207768-eb4ce37f-50ea-415f-9081-55bdb0b07e5a.png width=75%>
+
+     * Edit configurations in the Vim. Type `i` to edit, and in the first option insert the phrase `video=1920x1080`. Then enter `ESC` and `:wq` to save the configurations.
+
+        <img src=https://user-images.githubusercontent.com/96227984/163209962-86e4e17a-2bfd-48d9-a569-0e8390731ba8.png width=75%>
+
+     * Enter `reboot -f` to reboot the system and the resolution setting is done.
+       
+        <img src=https://user-images.githubusercontent.com/96227984/163207809-a01f7c3c-00f5-40fb-ae28-f2d9a44b6c54.png width=75%> 
+       
+  6. After you have booted/installed the system, you may want to turn on Intel Houdini for supporting ARM-based apps. To this end, open the `Terminal Emulator` app built in the system, enter `su` and grant the app superuser privileges. And then type `enable_nativebridge` to turn on Houdini.
 
 - **`ADB` Connection**
 
@@ -113,7 +132,7 @@ Note that the setup of different emulators can be very different and tricky some
 
 - **`ADB` Connection**
 
-   Turn on `ADB` connection permission in the developer options and you can see the IP address:port of the `ADB` server. Use `adb connect` to connect to the address:port.
+   Turn on `ADB` connection permission in the developer options and you can see the IP address of the `ADB` server. Use `adb connect` to connect to the address.
 
 ## QEMU-KVM
 
@@ -161,3 +180,4 @@ Note that the setup of different emulators can be very different and tricky some
 - **`ADB` Connection**
 
    Establish `ADB` connection through `adb connect 127.0.0.1:5555`.
+
