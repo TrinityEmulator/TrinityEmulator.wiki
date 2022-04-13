@@ -47,14 +47,12 @@
 
     <img src=https://user-images.githubusercontent.com/96227984/163094539-a651b364-9ef4-4e2b-b381-3021076c7f2d.png width=65%/>
 
-    <img src=https://user-images.githubusercontent.com/96227984/163094556-d66d0d22-fce4-4cca-9f01-0454243aacb1.png width=65%/>
-
 12. Installation begins.
 
     <img src="https://user-images.githubusercontent.com/96227984/162379764-775a88fa-f29a-472f-92f3-26469c7ff014.png" width=65%> 
 
 13. All done! Enjoy Trinity now. We recommend rebooting first instead of directly running as the resolution may be low if you choose to directly run (if that happens, an additional reboot can solve that).
 
-    <img src="https://user-images.githubusercontent.com/96227984/162379853-fb21ec61-5fa4-4a8a-8c10-25b9911c53cc.png" width=65%>
+    <img src=https://user-images.githubusercontent.com/96227984/163094556-d66d0d22-fce4-4cca-9f01-0454243aacb1.png width=65%/>
 
  
