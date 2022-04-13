@@ -175,7 +175,8 @@ Note that the setup of different emulators can be very different and tricky some
      -cdrom android-x86_64-7.1-r5.iso
      ```
   4. Install Android-x86, follow our guide [here](https://github.com/TrinityEmulator/TrinityEmulator/wiki/Guest-OS-Installation-Guide).
-  5. After you have booted/installed the system, you may want to turn on Intel Houdini for supporting ARM-based apps. To this end, open the `Terminal Emulator` app built in the system, enter `su` and grant the app superuser privileges. And then type `enable_nativebridge` to turn on Houdini.
+  5. Change Android's screen resolution following the step 5 of VMWare's configuration.
+  6. After you have booted/installed the system, you may want to turn on Intel Houdini for supporting ARM-based apps. To this end, open the `Terminal Emulator` app built in the system, enter `su` and grant the app superuser privileges. And then type `enable_nativebridge` to turn on Houdini.
 
 - **`ADB` Connection**
 
