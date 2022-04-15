@@ -10,13 +10,13 @@ Currently, Trinity sets up a 4-core virtual CPU, 4 GB memory, 64 GB storage and 
 
 3. If prompt: `connected to 127.0.0.1:5555`, you are connected. Else, retry step 2.
 
-## Normal Shutdown/Force Shutdown Upon Freezing
+## Shutdown and Force Shutdown
 1. For normal shutdown, click the upper-right `close` button. And then click the `Power off` button here.
 
     <img src=https://user-images.githubusercontent.com/96227984/163093245-4398d46c-c51b-4a65-88b3-481acfc2ceab.png width=65%>
 
 2. If Trinity unfortunately freezes, you can **quickly click the close button several times to force a shutdown**. Freezing has been observed on certain machines during their first boot of Trinity without the installation of the Guest OS. A shutdown and reboot can solve this. We have located the bug behind this and are working to fix it.
 
-## Resolving Persistent Problems After Installation
+## Formatting the Disk
 If you find that even a reboot cannot resolve some of the issues, particularly after you have installed the guest OS images, you can try the last resort that almost guarantees to solve any problems---erase the disk and start over. To this end, start a terminal and `cd` to the directory of your `hda.img` file, and type `.\x86_64-softmmu\qemu-img create -f qcow2 hda.img 64G`. A fresh start!
 
