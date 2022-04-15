@@ -2,7 +2,7 @@
 
 Please refer to the [wiki for graphics benchmark](https://github.com/TrinityEmulator/TrinityEmulator/wiki/Graphics-Benchmark) for hardware requirements. 
 
-To run the experiments, you should also download the game apps (Arena of Valor, Free Fire, Mech Arena, Infinity Ops, and Shadow Gun) first. **Note that although we test *Knives Out* rather than Mech Arena in our paper, we find that Knives Out's recent updates have some problems decompressing resources on Android 9.** Also, old versions are simply no longer usable as they cannot communicate with the servers due to Knives Out's official version restrictions. Therefore, we recommend you change it to Mech Arena, which is also an online first-person-shooter game as Knives Out, and should yield similar results.
+To run the experiments, you should also download the game apps (Arena of Valor, Free Fire, Mech Arena, Infinity Ops, and Shadow Gun) first. **Note that although we test *Knives Out* rather than Mech Arena in our paper, we find that Knives Out's recent updates have some problems decompressing resources on Android 9.** Also, old versions are simply no longer usable as they cannot communicate with the servers due to Knives Out's official version restrictions. Therefore, we recommend you change it to Mech Arena, which is also an online first-person-shooter game as Knives Out, and yield similar results.
 
 To fully demonstrate Trinity's power, you should adjust the graphics settings of the games to the highest quality and refresh rate (60 Hz) if possible. Further, if certain game apps crash on Trinity, please retry it several times. This may be caused by some random bugs in the not-yet-fully-mature system.
 
