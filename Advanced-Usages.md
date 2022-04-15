@@ -10,7 +10,7 @@ Currently, Trinity sets up a 4-core virtual CPU, 4 GB memory, 64 GB storage and 
 
 3. If prompt: `connected to 127.0.0.1:5555`, you are connected. Else, retry step 2.
 
-## Shutdown and Force Shutdown
+## Shutdown, and Force Shutdown Upon Freezing
 1. For normal shutdown, click the upper-right `close` button. And then click the `Power off` button here.
 
     <img src=https://user-images.githubusercontent.com/96227984/163093245-4398d46c-c51b-4a65-88b3-481acfc2ceab.png width=65%>
