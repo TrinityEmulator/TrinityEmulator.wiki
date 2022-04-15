@@ -1,6 +1,12 @@
 ## Experimental Setup
 
-Please refer to the [wiki for graphics benchmark](https://github.com/TrinityEmulator/TrinityEmulator/wiki/Graphics-Benchmark) for hardware requirements. To run the experiments, you should also download the game apps (Arena of Valor, Free Fire, Knives Out, Infinity Ops, and Shadow Gun) first. We next show you how to record FPS data for different emulators when running game apps. Specifically, we use [@Solopi](https://github.com/alipay/SoloPi), a well-designed industry-level app testing tool, to record FPS data on almost all emulators except DAOW and Bluestacks. This is because these two emulators lack critical system components for Solopi to function properly. FPS recording for the two emulators is done with [@MSI Afterburner](https://www.msi.com/Landing/afterburner/graphics-cards).
+Please refer to the [wiki for graphics benchmark](https://github.com/TrinityEmulator/TrinityEmulator/wiki/Graphics-Benchmark) for hardware requirements. 
+
+To run the experiments, you should also download the game apps (Arena of Valor, Free Fire, Mech Arena, Infinity Ops, and Shadow Gun) first. **Note that although we test *Knives Out* rather than Mech Arena in our paper, we find that Knives Out's recent updates have some problems decompressing resources on Android 9.** Also, old versions are simply no longer usable as they cannot communicate with the servers due to Knives Out's official version restrictions. Therefore, we recommend you change it to Mech Arena, which is also an online first-person-shooter game as Knives Out, and should yield similar results.
+
+To fully demonstrate Trinity's power, you should adjust the graphics settings of the games to the highest quality and refresh rate (60 Hz) if possible. Further, if certain game apps crash on Trinity, please retry it several times. This may be caused by some random bugs in the not-yet-fully-mature system.
+
+We next show you how to record FPS data for different emulators when running game apps. Specifically, we use [@Solopi](https://github.com/alipay/SoloPi), a well-designed industry-level app testing tool, to record FPS data on almost all emulators except DAOW and Bluestacks. This is because these two emulators lack critical system components for Solopi to function properly. FPS recording for the two emulators is done with [@MSI Afterburner](https://www.msi.com/Landing/afterburner/graphics-cards).
 
 ## Recording FPS Data with Solopi
 
@@ -41,8 +47,6 @@ Please refer to the [wiki for graphics benchmark](https://github.com/TrinityEmul
 
 ## Special Notes
 
-1. If certain game apps crash on Trinity, please retry it several times. This may be caused by some random bugs in the system.
+1. GAE maps `localhost` (i.e., `127.0.0.1`) to `10.0.2.2`. Therefore, if you wish to use Solopi on GAE, you should go to Solopi's `Settings` (upper right corner of the app), and edit the `ADB debug address` option to `10.0.2.2:5555`. You do not need to `adb tcpip 5555` for GAE.
 
-2. GAE maps `localhost` (i.e., `127.0.0.1`) to `10.0.2.2`. Therefore, if you wish to use Solopi on GAE, you should go to Solopi's `Settings` (upper right corner of the app), and edit the `ADB debug address` option to `10.0.2.2:5555`. You do not need to `adb tcpip` for GAE.
-
-3. For VMWare, the network is behind NAT. Therefore, you should always use the actual IP address of your emulator (see [here](https://github.com/TrinityEmulator/TrinityEmulator/wiki/Setup-of-Other-Emulators#vmware-workstation)) rather than `127.0.0.1` in the `adb tcpip` command for Solopi.
+3. If you still cannot get Solopi working, try change go to Solopi's `Settings` (upper right corner of the app), and edit the `ADB debug address` option to `localhost:4444` (ports other than 5555 should also be acceptable). And Enter `adb tcpip 4444` in your Windows terminal after you establish `ADB` connection. Then, retry the process again.
