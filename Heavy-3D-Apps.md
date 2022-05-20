@@ -2,7 +2,7 @@
 
 Please refer to the [wiki for graphics benchmark](https://github.com/TrinityEmulator/TrinityEmulator/wiki/Graphics-Benchmark) for hardware requirements. 
 
-To run the experiments, you should also download the game apps (Arena of Valor, Free Fire, Mech Arena, Infinity Ops, and Shadow Gun) first. **Note that although we test *Knives Out* rather than Mech Arena in our paper, we find that Knives Out's recent updates have some problems decompressing resources on Android 9.** Also, old versions are simply no longer usable as they cannot communicate with the servers due to Knives Out's official version restrictions. Therefore, we recommend you change it to Mech Arena, which is also an online first-person-shooter game as Knives Out, and yield similar results.
+To run the experiments, you should also download the game apps (Arena of Valor, Free Fire, Knives Out, Infinity Ops, and Shadow Gun) first. 
 
 To fully demonstrate Trinity's power, you should adjust the graphics settings of the games to the highest quality and refresh rate (60 Hz) if possible. Further, if certain game apps crash on Trinity, please retry it several times. This may be caused by some random bugs in the not-yet-fully-mature system.
 
@@ -50,3 +50,13 @@ We next show you how to record FPS data for different emulators when running gam
 1. GAE maps `localhost` (i.e., `127.0.0.1`) to `10.0.2.2`. Therefore, if you wish to use Solopi on GAE, you should go to Solopi's `Settings` (upper right corner of the app), and edit the `ADB debug address` option to `10.0.2.2:5555`. You do not need to `adb tcpip 5555` for GAE.
 
 3. If you still cannot get Solopi working, try change go to Solopi's `Settings` (upper right corner of the app), and edit the `ADB debug address` option to `localhost:4444` (ports other than 5555 should also be acceptable). And Enter `adb tcpip 4444` in your Windows terminal after you establish `ADB` connection. Then, retry the process again.
+
+3. To run Knives Out on Trinity, make sure you turn on the `Magnify with Button` option in the Accessibility setting as follows.
+
+   
+    <img width="45%" src="https://user-images.githubusercontent.com/96227984/169561504-aa9009eb-866e-42d1-9f21-93da2d214ca0.png">
+
+    <img width="45%" src="https://user-images.githubusercontent.com/96227984/169561599-e019c2ec-3bdf-425f-8b08-73da047e2e32.png">
+
+    <img width="45%" src="https://user-images.githubusercontent.com/96227984/169561664-07954da5-3766-481b-9378-b3018ce8da81.png">
+
