@@ -51,7 +51,7 @@ We next show you how to record FPS data for different emulators when running gam
 
 3. If you still cannot get Solopi working, try change go to Solopi's `Settings` (upper right corner of the app), and edit the `ADB debug address` option to `localhost:4444` (ports other than 5555 should also be acceptable). And Enter `adb tcpip 4444` in your Windows terminal after you establish `ADB` connection. Then, retry the process again.
 
-3. To run Knives Out on Trinity, make sure you turn on the `Magnify with Button` option in the Accessibility setting as follows.
+3. To run Knives Out on Trinity, make sure you have first turned on the `Magnify with Button` option in the Accessibility setting as follows.
 
    
     <img width="45%" src="https://user-images.githubusercontent.com/96227984/169561504-aa9009eb-866e-42d1-9f21-93da2d214ca0.png">
