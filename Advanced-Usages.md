@@ -10,6 +10,23 @@ Currently, Trinity sets up a 4-core virtual CPU, 4 GB memory, 64 GB storage and 
 
 3. If prompt: `connected to 127.0.0.1:5555`, you are connected. Else, retry step 2.
 
+## Change Screen Resolution
+1. If you haven't installed Trinity on disk following the [guide](https://github.com/TrinityEmulator/TrinityEmulator/wiki/Guest-OS-Installation-Guide), you can change the resolution as follows.
+
+  * Upon entering the grub, press the $Tab$ key as instructed on the grub UI.
+    
+     <img src=https://github-production-user-asset-6210df.s3.amazonaws.com/32576375/283583410-e765c789-7782-4a63-a151-05c4ac30772e.png width=65%>
+
+  * You can see the video configuration "video=1920x1080" in the boot parameters.
+     
+    <img src=https://github-production-user-asset-6210df.s3.amazonaws.com/32576375/283583754-eb84f81c-d295-4173-a6f2-490dcc98e340.png width=65%>
+
+  * Change it to any resolution you want. For example, you can change it to a vertical 9:16 resolution as follows:
+
+    <img src=https://github-production-user-asset-6210df.s3.amazonaws.com/32576375/283583953-ec686373-c2f0-4f55-a425-c09656f9568e.png width=65%>    
+
+2. If you already install Triniy on disk, you can change the resolution in the same way as VMware Workstation following the guide [here](https://github.com/TrinityEmulator/TrinityEmulator/wiki/Setup-of-Other-Emulators#vmware-workstation).
+
 ## Shutdown and Force Shutdown
 1. For normal shutdown, click the upper-right `close` button. And then click the `Power off` button here.
 
